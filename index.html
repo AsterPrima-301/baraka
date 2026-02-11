@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Baraka</title>
+    <style>
+        body {
+            font-family: "Courier New", monospace;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 40px;
+        }
+
+        .terminal {
+            background-color: #111827;
+            padding: 25px;
+            border-radius: 8px;
+            max-width: 650px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(0, 255, 170, 0.2);
+        }
+
+        .green { color: #22c55e; }
+        .blue { color: #38bdf8; }
+        .comment { color: #94a3b8; }
+
+        .glow {
+            color: #22c55e;
+            font-weight: bold;
+            animation: glow 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 5px #22c55e, 0 0 10px #22c55e;
+            }
+            to {
+                text-shadow: 0 0 15px #22c55e, 0 0 25px #22c55e;
+            }
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 8px 16px;
+            background-color: #22c55e;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: "Courier New", monospace;
+        }
+
+        button:hover {
+            background-color: #16a34a;
+        }
+
+        #hugMessage {
+            margin-top: 15px;
+            display: none;
+            color: #facc15;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="terminal">
+        <p class="green">user@life:~$ ping <span class="glow">Baraka</span></p>
+
+        <p>Hey <span class="glow">Baraka</span> 🙂</p>
+
+        <p>
+            Just checking in to see how your day executed.
+            Hope there were no unexpected bugs or system failures.
+        </p>
+
+        <p>
+            If I seemed a bit offline yesterday, my system was under maintenance 
+            I was feeling a little under the weather, so I needed a reboot.
+            I’m fully operational now.
+        </p>
+
+        <p>
+            Also… the conversation logs have been slightly quiet.
+            I kind of miss our small updates.
+        </p>
+
+        <p class="blue">Press Enter to receive a virtual hug.</p>
+
+        <button onclick="sendHug()">Enter</button>
+
+        <p id="hugMessage">🤗 Hug successfully delivered to Baraka. Connection secure.</p>
+
+        <p class="comment">// Awaiting response from Baraka...</p>
+    </div>
+
+    <script>
+        function sendHug() {
+            document.getElementById("hugMessage").style.display = "block";
+        }
+    </script>
+</body>
+</html>
